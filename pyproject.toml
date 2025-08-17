@@ -1,0 +1,28 @@
+[project]
+name = "dl-from-scratch"
+version = "0.1.0"
+description = "Deep Learning From Scratch – exercises and minimal framework"
+authors = [
+    { name = "Denis Grachev", email = "dgrachev@gmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "torch",
+    "notebook",      # for Jupyter/Colab
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "black",
+    "ruff",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["framework"]
